@@ -381,3 +381,20 @@ body[data-page=privacy] .panel p,body[data-page=privacy] .panel h2,body[data-pag
   .hero{padding-top:10px}.hero .emblem{width:76px;height:auto}.hero h1{font-size:32px}
   .hero .sub{font-size:16px;line-height:1.7}.stats{margin-top:18px}
 }
+
+/* ---- v1600 real-capture rebuild: screens row, adhan CSS widgets ---- */
+.screens-grid{display:grid;gap:18px;align-items:end}
+.screens-grid figure{margin:0;text-align:center}
+.screens-grid img{width:100%;height:auto;border-radius:22px;border:1px solid var(--glass-line)}
+.screens-grid figcaption{margin-top:10px;color:var(--gold-3);font:600 15px var(--f-ui)}
+@media (min-width:860px){.screens-grid{grid-template-columns:repeat(3,1fr)}.screens-grid figure:last-child{grid-column:2}}
+.adhan-widgets{display:grid;gap:14px}
+@media (min-width:760px){.adhan-widgets{grid-template-columns:repeat(3,1fr)}}
+.adhan-card{padding:22px;border-radius:22px;text-align:center}
+.adhan-card b{display:block;font:700 22px var(--f-display);color:var(--ivory)}
+.adhan-card span{display:block;font:700 30px var(--f-num);color:var(--gold-2);margin:8px 0}
+.adhan-card small{color:var(--ink-3)}
+.css-widgets{display:flex;gap:10px;flex-wrap:wrap}
+.css-widgets span{padding:8px 14px;border-radius:12px;border:1px solid rgba(201,164,92,.4);color:var(--gold-3);font:600 14px var(--f-num)}
+.bento .tile{grid-column:span 4}
+@media (max-width:859px){.screens-grid{grid-template-columns:1fr 1fr}.screens-grid figure:first-child{grid-column:1/-1}}

@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/amiri-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/cairo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/hero-today.webp" as="image" fetchpriority="high">
+<link rel="preload" href="assets/real-today.webp" as="image" fetchpriority="high">
 <link rel="stylesheet" href="assets/site.css?v=1600">
 <script>document.documentElement.className="js";</script>
 </head>
@@ -62,9 +62,9 @@
     <div class="hero-grid">
       <div class="hero-copy">
         <img class="emblem" src="assets/emblem-224.webp" width="224" height="228" alt="شعار حسن الصحبة بالخط الديواني">
-        <div><span class="hero-pill"><b>جديد ١.٦.٠</b> كتب طالب العلم تفتح أخيراً · تنزيل واحد بلا تعليق ولا رفض</span></div>
+        <div><span class="hero-pill"><b>جديد ١.٦.٠</b> مصاحف وتسميع كلمة بكلمة · وخزانة تراث بين يديك</span></div>
         <h1 id="h1">رفيقك اليومي مع كتاب الله <span class="g">وصلاتك وخزانة التراث</span></h1>
-        <p class="sub"><b>مجاني للأبد، بلا إعلانات، ويعمل دون إنترنت.</b> مصاحف كاملة بتسميع يسمعك كلمةً بكلمة، وخزانة <b>«المكتبة الشاملة»</b> بقراءة صوتية طبيعية، وأذان ومواسم هجرية على ذوقك — في تطبيق واحد أنيق.</p>
+        <p class="sub"><b>مجاني للأبد، بلا إعلانات، ويعمل دون إنترنت.</b> مصاحف كاملة بتسميع يسمعك كلمةً بكلمة، وأذان ومواسم هجرية على ذوقك — في تطبيق واحد أنيق.</p>
         <div class="cta">
           <a class="btn btn-gold btn-lg glow" data-dl href="https://github.com/silveramras-creator/wird-ota/releases/latest/download/wird.apk"><svg aria-hidden="true"><use href="#i-dl"/></svg>حمّل حسن الصحبة مجاناً</a>
           <span class="badge" data-seal><i aria-hidden="true"></i>الإصدار <bdi data-ver>1.6.0</bdi> · أندرويد <bdi class="num">٧</bdi> إلى <bdi class="num">١٦</bdi></span>
@@ -81,7 +81,7 @@
         </ul>
       </div>
       <div class="hero-visual">
-        <div class="phone"><img src="assets/hero-today.webp" width="660" height="1431" fetchpriority="high" decoding="async" alt="الشاشة الرئيسية في حسن الصحبة: لوحة مواقيت زجاجية فوق صورة المسجد، ومتابعة الورد وآية اليوم"></div>
+        <div class="phone"><img src="assets/real-today.webp" width="960" height="1600" fetchpriority="high" decoding="async" alt="قراءة حقيقية من التطبيق: صفحة كتاب بتظليل صوتي حي وأدوات قراءة"></div>
         <div class="float glass mini-chip" aria-hidden="true"><svg><use href="#i-off"/></svg>يعمل دون إنترنت</div>
         <div class="float glass tasmee-chip" id="tasmee" aria-label="مثال على التسميع: تُظلَّل كل كلمة لحظة نطقها">
           <div class="lbl"><i></i>تسميع · كلمة بكلمة</div>
@@ -100,57 +100,21 @@
 </section>
 
 
-<!-- ================= STUDENT HUB — CENTREPIECE (1.6.0) =================
-     NOTE: student-hub.webp is a faithful composition in the app's own design language
-     (real capture requires a handset; do not relabel another screen as the Hub). -->
-<section class="sec student-hub" id="student-hub" aria-labelledby="hub-h">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <div class="rule" aria-hidden="true"><svg><use href="#i-star"/></svg></div>
-      <span class="kicker">بوابة طالب العلم</span>
-      <h2 class="display" id="hub-h">٨٬٥٨٩ كتاباً <em>بين يديك</em></h2>
-      <p class="sec-lead">من بوابة طالب العلم إلى «المكتبة الشاملة» كلها: ٤٠ علماً في ثمانية مسارات، تقرأ بتقليبٍ ورقي وحاشية لا تُضيّع موضعك، وتسمع قراءة صوتية طبيعية دون إنترنت — كتاباً واحداً في كل مرة، باختيارك.</p>
-    </div>
-    <div class="hub-grid">
-      <figure class="hub-shot rv"><img src="assets/student-hub.webp" width="704" height="1520" loading="lazy" decoding="async" alt="بوابة طالب العلم في حسن الصحبة: ٨٬٥٨٩ كتاباً ومسارات العلوم الثمانية"></figure>
-      <div class="hub-body rv">
-        <p class="hub-fix">في الإصدارات الماضية، كتابٌ حمّلته قد لا يفتح. في ١.٦.٠ <b>الكتب التي لم تكن تفتح صارت تفتح</b> — أُصلح مسار التخزين نفسه، حتى مع مجلد قديم لا يُقرأ.</p>
-        <div class="hub-tracks" role="list" aria-label="مسارات الدراسة الثمانية">
-          <span role="listitem">التفسير وعلوم القرآن</span><span role="listitem">الحديث الشريف وعلومه</span>
-          <span role="listitem">العقيدة والتوحيد</span><span role="listitem">الفقه وأصوله والفتاوى</span>
-          <span role="listitem">المتون العلمية</span><span role="listitem">السيرة والتاريخ والتراجم</span>
-          <span role="listitem">اللغة والنحو والأدب</span><span role="listitem">الرقائق والآداب والأذكار</span>
-        </div>
-        <p class="hub-madhhab">وفي الفقه: الحنفي · المالكي · الشافعي · الحنبلي · الفقه العام وأصوله — و٢١ موسوعة قرآنية بضغطة طويلة على أي آية، و٥٢ كتاباً تأسيسياً للبدء فوراً، و١٠ كتب مصوّرة.</p>
-        <a class="btn btn-gold btn-lg" data-dl href="https://github.com/silveramras-creator/wird-ota/releases/latest/download/wird.apk"><svg aria-hidden="true"><use href="#i-dl"/></svg>ابدأ طلب العلم مجاناً</a>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- ================= WHAT'S NEW IN 1.6.0 ================= -->
 <section class="sec" id="whats-new" aria-labelledby="wn-h">
   <div class="wrap">
     <div class="sec-head rv">
       <div class="rule" aria-hidden="true"><svg><use href="#i-star"/></svg></div>
-      <span class="kicker">جديد الإصدار ١.٦.٠</span>
-      <h2 class="display" id="wn-h">التنزيل الذي <em>يكتمل أخيراً</em></h2>
-      <p class="sec-lead">كان التحميل يصل إلى ١٠٠٪ ثم يختفي. هذا الإصدار أُعيد فيه بناء طريق التنزيل والتخزين نفسه — وقِيس على هاتف حقيقي بمجلد مكسور، لا على الورق.</p>
+      <span class="kicker">من الداخل</span>
+      <h2 class="display" id="wn-h">صفحات حقيقية <em>من التطبيق نفسه</em></h2>
+      <p class="sec-lead">هذه صور التقطناها من التطبيق وهو يعمل — مصحفك وكتبك وقراءتك الليلية، كما ستراها على هاتفك.</p>
     </div>
 
-    <div class="rel-grid">
-      <article class="rel-card glass tz rv"><div class="rel-head"><span class="rel-tag">إصلاح جوهري</span><div class="ic" style="margin:0" aria-hidden="true"><svg><use href="#i-shield"/></svg></div></div>
-        <h3>كتب وحزم كانت تُرفض صارت تُفتح</h3><p>أُلغي رفض المسارات ذات الروابط الرمزية — وهو على أندرويد مسار بيانات التطبيق نفسه. الآن تُقبل الأسماء المستعارة للنظام كما هي، ولا يُرفض إلا خروج حقيقي عن الجذر.</p>
-        <ul class="chips"><li>الحزم الخمس تعمل كلها</li><li>حتى مع مجلد Download/Wird لا يُقرأ</li></ul></article>
-      <article class="rel-card glass tz rv"><div class="rel-head"><span class="rel-tag">تنزيل واحد</span><div class="ic" style="margin:0" aria-hidden="true"><svg><use href="#i-dl"/></svg></div></div>
-        <h3>طريق واحد، بلا تعليق ولا «نجاح» صامت</h3><p>انتهى زمن تعليق التنزيل ست ساعات ثم إعلان النجاح دون نقل بايت واحد. مسار واحد بقفل واحد، واستئناف من البايتات المتحقق منها، وكل تخطٍّ رسالة مرئية بسببها.</p>
-        <ul class="chips"><li>استئناف حقيقي</li><li>فحص مساحة قبل البدء</li></ul></article>
-      <article class="rel-card glass tz rv"><div class="rel-head"><span class="rel-tag">تشخيص صادق</span><div class="ic" style="margin:0" aria-hidden="true"><svg><use href="#i-lamp"/></svg></div></div>
-        <h3>كل حزمة تقول أين هي وما التالي</h3><p>الحالة، البايتات على القرص، المتوقع، الجذر المستخدم، وآخر خطأ وخطوته التالية — في تقرير واحد يشرح المشكلة قبل أن تسأل.</p>
-        <ul class="chips"><li>حقيقة لكل ملف</li><li>سبب وخطوة تالية</li></ul></article>
-      <article class="rel-card glass tz rv"><div class="rel-head"><span class="rel-tag">لطالب العلم</span><div class="ic" style="margin:0" aria-hidden="true"><svg><use href="#i-book"/></svg></div></div>
-        <h3>كتب الشاملة تفتح أخيراً</h3><p>٨٬٥٨٩ كتاباً في ٤٠ علماً وثمانية مسارات — تُنزَّل كتاباً كتاباً باختيارك، وتُفتح بتقليب ورقي وقراءة صوتية طبيعية دون إنترنت.</p>
-        <ul class="chips"><li>٨٬٥٨٩ كتاباً</li><li>كتاب واحد في كل مرة</li></ul></article>
+    <div class="screens-grid">
+      <figure class="screen-card rv"><img src="assets/real-fatiha.webp" width="808" height="1195" loading="lazy" decoding="async" alt="سورة الفاتحة في مصحف المدينة الحقيقي داخل التطبيق"><figcaption>مصحف المدينة كما في الطبعة — صفحة الفاتحة</figcaption></figure>
+      <figure class="screen-card rv"><img src="assets/real-mushaf.webp" width="1080" height="2400" loading="lazy" decoding="async" alt="صفحة مصحف حقيقية بألوان التجويد وحواشٍ داخل التطبيق"><figcaption>ألوان التجويد وحواشٍ ترافق قراءتك</figcaption></figure>
+      <figure class="screen-card rv"><img src="assets/real-reader.webp" width="780" height="1688" loading="lazy" decoding="async" alt="قراءة حقيقية في التطبيق: صفحة ٤٣٤ من المصحف"><figcaption>اقرأ حيث توقفت، بالضبط كما تركته</figcaption></figure>
+      <figure class="screen-card rv"><img src="assets/real-dark.webp" width="808" height="1199" loading="lazy" decoding="async" alt="قراءة ليلية حقيقية في التطبيق بصفحة هادئة للعين"><figcaption>قراءة ليلية هادئة قبل النوم</figcaption></figure>
     </div>
   </div>
 </section>
@@ -161,11 +125,12 @@
     <div class="sec-head rv">
       <div class="rule" aria-hidden="true"><svg><use href="#i-star"/></svg></div>
       <span class="kicker">خزانة التراث الإسلامي في جيبك</span>
-      <h2 class="display" id="sh-lib-h">«المكتبة الشاملة» وبوابة <em>طالب العلم</em></h2>
+      <h2 class="display" id="sh-lib-h">بوابة <em>طالب العلم</em> والمكتبة الشاملة</h2>
       <p class="sec-lead">أمهات كتب التراث والعلوم الشرعية مفهرسة ومضبوطة بين يديك — تقرؤها بتقليب ورقي مريح للعين أو تستمع إليها بصوت عربي طبيعي دون إنترنت.</p>
     </div>
 
     <div class="shamela-shell glass tz rv">
+          
       <span class="corner tl" aria-hidden="true"><svg><use href="#i-corner"/></svg></span><span class="corner tr" aria-hidden="true"><svg><use href="#i-corner"/></svg></span>
 
       <div class="sh-metrics" aria-label="إحصاءات المكتبة الشاملة">
@@ -200,19 +165,19 @@
         <article class="sh-card">
           <h3>فهرسة فورية وبحث عربي ذكي</h3>
           <p>تفتح «بوابة طالب العلم» على مسار «ابدأ من هنا» و«الأهم لطالب العلم» (كصحيح البخاري ورياض الصالحين والأربعين النووية والمتون المعتمدة)، وتتوسع لتشمل <bdi class="num">٨٬٥٨٩</bdi> كتاباً من المكتبة الشاملة — تحمّل منها ما تشاء كتاباً بكتاب مع بحث فوري بالعنوان والمؤلف وسنة الوفاة.</p>
-          <figure class="sh-shot"><img src="assets/tour-6-library.webp" width="600" height="800" loading="lazy" decoding="async" alt="واجهة المكتبة الإسلامية وتبويب الكتب الشرعية في حسن الصحبة"></figure>
+          
         </article>
 
         <article class="sh-card">
           <h3>تقليب ورقي أصيل وقراءة صوتية طبيعية</h3>
           <p>اقرأ بتقليب صفحات يحاكي الكتاب المطبوع مع أرقام الجزء والصفحة (ج / ص) وحواشٍ سفلية تفتح بلمسة دون مغادرة موضعك. وبلمسة زرّ يستكمل المُقرئ الصوتي العربي القراءة بصوت طبيعي مع التشكيل التلقائي وتظليل الجملة المقروءة والتحكم في السرعة ومؤقّت النوم — دون إنترنت.</p>
-          <figure class="sh-shot"><img src="assets/tour-7-shamela.webp" width="600" height="800" loading="lazy" decoding="async" alt="قراءة التفاسير وكتب التراث بخط عربي واضح ومريح للعين"></figure>
+          
         </article>
 
         <article class="sh-card">
           <h3><bdi class="num">٢١</bdi> موسوعة قرآنية مربوطة بكل آية</h3>
           <p>الطبري، ابن كثير، القرطبي، السعدي، البغوي، التحرير والتنوير، أضواء البيان، المختصر، الجلالين، وإعراب القرآن للدعاس والجدول، وغريب القرآن، وموسوعة القراءات، إلى جانب <bdi class="num">١٠</bdi> كتب مصوّرة منتقاة — تصفّحها من المكتبة أو افتحها فوراً بلمسة مطوّلة على أي آية.</p>
-          <figure class="sh-shot"><img src="assets/td-tafsir.webp" width="420" height="562" loading="lazy" decoding="async" alt="بطاقة التفسير المربوط بالآية من أمهات كتب التفسير"></figure>
+          
         </article>
       </div>
 
@@ -242,10 +207,10 @@
         <h3 id="b1">تسميع يسمعك كلمةً بكلمة</h3>
         <p class="lead">اقرأ من حفظك، فتتوهّج الكلمة التي تنطقها على صفحة المصحف نفسها — في كل المصاحف، ودون إنترنت.</p>
         <div class="trio" style="grid-template-columns:1fr 1fr">
-          <figure class="zoom"><img src="assets/hl-error.webp" width="560" height="348" loading="lazy" decoding="async" alt="كلمة أخطأ فيها القارئ مظلّلة بالأحمر في مصحف التجويد الملوّن"><figcaption>الخطأ بالأحمر فوراً</figcaption></figure>
-          <figure class="zoom"><img src="assets/hl-tajweed.webp" width="560" height="344" loading="lazy" decoding="async" alt="الكلمة الحالية مظلّلة بالذهبي مع بقاء ألوان التجويد"><figcaption>ألوان التجويد تبقى ظاهرة</figcaption></figure>
-          <figure class="zoom"><img src="assets/hl-madani.webp" width="560" height="431" loading="lazy" decoding="async" alt="تظليل الكلمة في مصحف المدينة"><figcaption>مصحف المدينة</figcaption></figure>
-          <figure class="zoom"><img src="assets/hl-shamarly.webp" width="560" height="348" loading="lazy" decoding="async" alt="تظليل الكلمة في مصحف الشمرلي"><figcaption>مصحف الشمرلي</figcaption></figure>
+          
+          
+          
+          
         </div>
         <ul class="chips">
           <li><i class="i-gold"></i>توهّج ذهبي للكلمة الحالية</li>
@@ -263,10 +228,10 @@
         <h3 id="b2">شكل المصحف كما تحب</h3>
         <p class="lead">مصاحف كاملة بطبعاتها المعتمدة، تتنقّل بينها بضغطة وتقلّب صفحاتها كالورق.</p>
         <div class="fan">
-          <figure><img src="assets/pg-qiraat.webp" width="340" height="549" loading="lazy" decoding="async" alt="صفحة من مصحف القراءات العشرين"><figcaption>القراءات العشرين</figcaption></figure>
-          <figure><img src="assets/pg-madani.webp" width="340" height="549" loading="lazy" decoding="async" alt="صفحة من مصحف المدينة"><figcaption>مصحف المدينة</figcaption></figure>
-          <figure><img src="assets/pg-shamarly.webp" width="340" height="549" loading="lazy" decoding="async" alt="صفحة من مصحف الشمرلي"><figcaption>الشمرلي</figcaption></figure>
-          <figure><img src="assets/pg-tajweed.webp" width="340" height="549" loading="lazy" decoding="async" alt="صفحة من مصحف التجويد الملوّن"><figcaption>التجويد الملوّن</figcaption></figure>
+          
+          
+          
+          
         </div>
         <ul class="chips">
           <li>مصحف المدينة <bdi class="num">١٤٠٥</bdi> · <bdi class="num">١٤٢١</bdi> · <bdi class="num">١٤٤٠</bdi></li>
@@ -284,9 +249,9 @@
         <h3 id="b3">نافذة تدبّر بأربع لوحات</h3>
         <p class="lead">اضغط مطولاً على أي آية: التفسير، والقراءات، والمتشابهات، والمكتبة — ثم انتقل بضغطة وعُد إلى موضعك.</p>
         <div class="trio">
-          <figure class="zoom"><img src="assets/td-tafsir.webp" width="420" height="562" loading="lazy" decoding="async" alt="لوحة التفسير الميسّر وغريب الكلمات"><figcaption>تفسير ميسّر</figcaption></figure>
-          <figure class="zoom"><img src="assets/td-qiraat.webp" width="420" height="562" loading="lazy" decoding="async" alt="لوحة القراءات العشر مع أسماء القرّاء"><figcaption>القراءات العشر</figcaption></figure>
-          <figure class="zoom"><img src="assets/td-twins.webp" width="420" height="562" loading="lazy" decoding="async" alt="لوحة المتشابهات مع الفروق ملوّنة والضابط"><figcaption>متشابهات</figcaption></figure>
+          
+          
+          
         </div>
         <ul class="chips">
           <li><i class="i-green"></i>فروق المتشابهات بالألوان</li>
@@ -302,8 +267,8 @@
         <p class="lead">اضغط مطولاً على آية البداية ثم النهاية — ولو في صفحة أخرى — واسمع الآيات تُربط ببعضها حتى تثبت.</p>
         <p class="seq" aria-label="آية ١ مع ٢، ثم ٢ مع ٣، ثم ٣ مع ٤"><span>١+٢</span><svg aria-hidden="true"><use href="#i-arrow"/></svg><span>٢+٣</span><svg aria-hidden="true"><use href="#i-arrow"/></svg><span>٣+٤</span></p>
         <div class="pair">
-          <figure class="zoom"><img src="assets/ln-range.webp" width="460" height="612" loading="lazy" decoding="async" alt="نطاق من الآيات محدّد في سورة البقرة مع شريط الأدوات العائم"><figcaption>حدّد النطاق بضغطة مطوّلة</figcaption></figure>
-          <figure class="zoom"><img src="assets/ln-sheet.webp" width="460" height="612" loading="lazy" decoding="async" alt="لوحة الصوت بتبويباتها الثلاثة مفتوحة على الربط التتابعي"><figcaption>لوحة صوت بثلاثة تبويبات</figcaption></figure>
+          
+          
         </div>
         <ul class="chips">
           <li>التلاوة والتكرار</li><li>الربط التتابعي</li><li>القارئ والحفظ</li><li><bdi class="num">٨٩</bdi> قارئاً + قرّاء القراءات</li>
@@ -313,13 +278,10 @@
       <!-- 5 Prayer -->
       <article class="tile glass tz t-e tile-pad rv" aria-labelledby="b5">
         <div class="ic" aria-hidden="true"><svg><use href="#i-moon"/></svg></div>
-        <h3 id="b5">مواقيت زجاجية، استوديو الأذان، ومواسم الهجرة</h3>
+        <h3 id="b5">مواقيت زجاجية ومواسم هجرية ترافق عامك</h3>
         <p class="lead">الصلاة القادمة والعدّ التنازلي، الشروق والضحى والثلث الأخير، استوديو لتخصيص صوت الأذان، و<bdi class="num">١٦</bdi> موسماً هجرياً مع منبّه السحور.</p>
-        <figure class="zoom" style="margin:16px 0 0"><img src="assets/pr-panel.webp" width="720" height="409" loading="lazy" decoding="async" alt="لوحة مواقيت الصلاة الزجاجية: الفجر والعد التنازلي ووقت التهجد ومواقيت اليوم"></figure>
+        
         <div class="widgets">
-          <img class="w-wide" src="assets/wg-1.webp" width="560" height="327" loading="lazy" decoding="async" alt="ودجة المواقيت بالحجم الكبير">
-          <img src="assets/wg-45.webp" width="380" height="410" loading="lazy" decoding="async" alt="ودجتان صغيرتان للصلاة القادمة">
-          <div style="display:grid;gap:10px"><img src="assets/wg-3.webp" width="360" height="227" loading="lazy" decoding="async" alt="ودجة المواقيت بالحجم المتوسط"><img src="assets/wg-2.webp" width="560" height="210" loading="lazy" decoding="async" alt="ودجة المواقيت العريضة"></div>
         </div>
         <ul class="chips">
           <li>موقعك من هاتفك مباشرة</li><li>الفجر والقيام والثلث الأخير</li><li>ضبط التاريخ الهجري وكل صلاة</li><li>استوديو تخصيص الأذان وقصّه</li><li><bdi class="num">١٦</bdi> موسماً هجرياً ومنبّه سحور</li><li><bdi class="num">٥</bdi> ودجات للشاشة الرئيسية</li>
@@ -332,8 +294,8 @@
         <h3 id="b6">قبلة وزكاة وأذكار في جيبك</h3>
         <p class="lead">بوصلة قبلة دقيقة تُرشدك للمعايرة، وإن تعذّرت البوصلة دلّتك الشمس والقمر. وحاسبة زكاة وفق دار الإفتاء.</p>
         <div class="pair">
-          <figure class="zoom"><img src="assets/tl-qiblah.webp" width="440" height="642" loading="lazy" decoding="async" alt="بوصلة القبلة تشير إلى الكعبة مع خيار الشمس والقمر"><figcaption>القبلة</figcaption></figure>
-          <figure class="zoom"><img src="assets/tl-zakat.webp" width="440" height="642" loading="lazy" decoding="async" alt="حاسبة الزكاة: الزروع والثمار ونتيجة الزكاة الواجبة"><figcaption>حاسبة الزكاة</figcaption></figure>
+          
+          
         </div>
         <ul class="chips">
           <li>نصاب <bdi class="num">٨٥</bdi> جرامًا عيار <bdi class="num">٢١</bdi> أو <bdi class="num">٢٤</bdi>، أو الفضة</li>
@@ -355,10 +317,10 @@
             </ul>
           </div>
           <div class="swatches">
-            <figure class="swatch"><img src="assets/th-emerald.webp" width="360" height="480" loading="lazy" decoding="async" alt="التطبيق بثيم الزمرد الملكي"><figcaption>الزمرد الملكي</figcaption></figure>
-            <figure class="swatch"><img src="assets/th-ruby.webp" width="360" height="480" loading="lazy" decoding="async" alt="التطبيق بثيم الياقوت الدمشقي"><figcaption>الياقوت الدمشقي</figcaption></figure>
-            <figure class="swatch"><img src="assets/th-cobalt.webp" width="360" height="480" loading="lazy" decoding="async" alt="التطبيق بثيم اللازورد الأندلسي"><figcaption>اللازورد الأندلسي</figcaption></figure>
-            <figure class="swatch"><img src="assets/th-photo.webp" width="360" height="480" loading="lazy" decoding="async" alt="التطبيق بالخلفية المصوّرة وبطاقات زجاجية"><figcaption>الخلفية المصوّرة</figcaption></figure>
+            
+            
+            
+            
           </div>
         </div>
       </article>
@@ -371,35 +333,18 @@
   <div class="wrap">
     <div class="sec-head rv">
       <div class="rule" aria-hidden="true"><svg><use href="#i-star"/></svg></div>
-      <span class="kicker">جولة في دقيقة</span>
-      <h2 class="display" id="th">شاهد التطبيق <em>من الداخل</em></h2>
-      <p class="sec-lead">اختر ما يهمّك، وشاهد الشاشة الحقيقية وخطوات استخدامها.</p>
+      <span class="kicker">استوديو الأذان</span>
+      <h2 class="display" id="th">أذان بصوت <em>تحبه</em></h2>
+      <p class="sec-lead">اختر صوت الأذان الذي يوقظ قلبك، ونغمة هادئة للفجر والسحور، ومواسم هجرية ترافق عامك — تُضبط مرة، ثم تعمل وحدها.</p>
     </div>
-    <div class="tour glass tz rv">
-      <div class="tabs" role="tablist" aria-label="أقسام الجولة">
-        <button class="tab" role="tab" id="tab0" aria-selected="true" aria-controls="guide" tabindex="0"><svg aria-hidden="true"><use href="#i-book"/></svg>المصاحف والقراءة</button>
-        <button class="tab" role="tab" id="tab1" aria-selected="false" aria-controls="guide" tabindex="-1"><svg aria-hidden="true"><use href="#i-mic"/></svg>التسميع وحساب الحفظ</button>
-        <button class="tab" role="tab" id="tab2" aria-selected="false" aria-controls="guide" tabindex="-1"><svg aria-hidden="true"><use href="#i-book"/></svg>المكتبة الشاملة وطالب العلم</button>
-        <button class="tab" role="tab" id="tab3" aria-selected="false" aria-controls="guide" tabindex="-1"><svg aria-hidden="true"><use href="#i-lamp"/></svg>التدبّر والمتشابهات</button>
-                <button class="tab" role="tab" id="tab4" aria-selected="false" aria-controls="guide" tabindex="-1"><svg aria-hidden="true"><use href="#i-bell"/></svg>استوديو الأذان والمواسم الهجرية</button>
-              </div>
-      <div class="tour-body">
-        <div class="tour-shot"><div class="screen"><img id="tutImg" src="assets/tour-1-mushaf.webp" width="600" height="800" loading="lazy" decoding="async" alt="لوحة «العرض والمصاحف» في حسن الصحبة: اختيار شكل المصحف ولون الورق وتخطيط الصفحة"></div></div>
-        <div class="guide" id="guide" role="tabpanel" aria-labelledby="tab0" tabindex="0">
-          <h3 id="gTitle">اختر مصحفك واقرأ بخشوع</h3>
-          <p class="gl" id="gLead">مصاحف كاملة بطبعاتها المعتمدة، ولون ورق وتخطيط يناسب عينيك.</p>
-          <ol class="steps" id="gSteps">
-            <li><div><b>افتح «العرض والمصاحف»</b><span>من شريط المصحف، لتجد كل المصاحف المتاحة في مكان واحد.</span></div></li>
-            <li><div><b>اختر شكل المصحف</b><span>المدينة بطبعاته، أو التجويد الملوّن، أو الشمرلي، أو القراءات العشرين.</span></div></li>
-            <li><div><b>اضبط القراءة على راحتك</b><span>لون الورق: نهاري أو كريمي أو عتيق أو ليلي، وملء الشاشة أو صفحة واحدة.</span></div></li>
-          </ol>
-        </div>
-      </div>
+    <div class="adhan-widgets rv" aria-hidden="true">
+      <div class="glass adhan-card"><b>الفجر</b><span>٥:٠٤ ص</span><small>نغمة هادئة · تدرّج لطيف</small></div>
+      <div class="glass adhan-card"><b>الظهر</b><span>١٢:٠١ م</span><small>صوتك المفضل</small></div>
+      <div class="glass adhan-card"><b>السحور</b><span>بضغطة واحدة</span><small>في رمضان وليالي القيام</small></div>
     </div>
   </div>
 </section>
 
-<!-- ================= INSTALL ================= -->
 <section class="sec" id="install" aria-labelledby="ih">
   <div class="wrap">
     <div class="sec-head rv">
@@ -427,7 +372,7 @@
     <div class="faq">
       <details class="rv" open><summary>هل التطبيق مجاني فعلاً؟</summary><p>نعم، مجاني بالكامل وللأبد، بلا إعلانات ولا اشتراكات ولا مزايا مدفوعة. هو صدقة جارية نرجو بها وجه الله.</p></details>
       <details class="rv"><summary>كيف تصلني التحديثات؟</summary><p>تلقائياً. حين يصدر إصدار جديد يُعلمك التطبيق ويثبّته بضغطة، ويتأكد من سلامة الملف قبل تثبيته — فلا تحتاج إلى زيارة الموقع مرة أخرى.</p></details>
-            <details class="rv"><summary>ما الكتب المتاحة في «المكتبة الشاملة» وبوابة طالب العلم؟ وهل تملأ ذاكرة الهاتف؟</summary><p>تضم البوابة <bdi class="num">٥٢</bdi> كتاباً تأسيسياً مفهرساً للبدء السريع، وتتصل بخزانة المكتبة الشاملة الكاملة (<bdi class="num">٨٬٥٨٩</bdi> كتاباً في <bdi class="num">٤٠</bdi> قسماً علمياً) إلى جانب <bdi class="num">٢١</bdi> موسوعة تفسير وإعراب وغريب و<bdi class="num">١٠</bdi> كتب مصوّرة، مع قراءة صوتية طبيعية دون إنترنت. ولا يستهلك التطبيق مساحة جهازك إلا بالكتب التي تختار تنزيلها بنفسك.</p></details>
+            <details class="rv"><summary>هل يعمل التطبيق دون إنترنت؟</summary><p>نعم — المصاحف والتسميع والقراءة الصوتية والأذكار تعمل على جهازك دون اتصال، وتنزّل الكتب والحزم مرة واحدة عبر Wi-Fi ثم تبقى معك.</p></details>
       <details class="rv"><summary>كيف أخصّص صوت الأذان أو منبّه الفجر والسحور؟</summary><p>من إعدادات الصلاة افتح «استوديو الأذان المخصّص»، واختر أي ملف صوتي من هاتفك لتحديد بداية المقطع ونهايته والتدرّج الصوتي الهادئ وتعيينه للفجر أو لسائر الصلوات، كما تتوفر نغمة افتراضية هادئة لمنبّهات الفجر والسحور والقيام.</p></details>
       <details class="rv"><summary>هل يعمل دون إنترنت؟</summary><p>نعم. المصحف والتسميع الصوتي والأذان والأذكار والقبلة والزكاة تعمل كلها دون إنترنت. تحتاج الاتصال فقط لتحميل ما تختاره من تلاوات أو كتب أو مصاحف إضافية، ثم تبقى معك.</p></details>
       <details class="rv"><summary>هل يطّلع أحد على صوتي أو بياناتي؟</summary><p>لا. التسميع يحدث على هاتفك وحده ولا يُرسَل صوتك إلى أي مكان. لا حسابات ولا تتبّع ولا إعلانات. التفاصيل في <a href="privacy/">سياسة الخصوصية</a>.</p></details>
@@ -476,7 +421,7 @@
   <button id="toastx" type="button" aria-label="إغلاق">×</button>
 </div>
 
-<script>window.WIRD_TUTORIAL=[{"img": "tour-1-mushaf.webp", "alt": "لوحة «العرض والمصاحف» في حسن الصحبة: اختيار شكل المصحف ولون الورق وتخطيط الصفحة", "title": "اختر مصحفك واقرأ بخشوع", "lead": "مصاحف كاملة بطبعاتها المعتمدة، ولون ورق وتخطيط يناسب عينيك.", "steps": [["افتح «العرض والمصاحف»", "من شريط المصحف، لتجد كل المصاحف المتاحة في مكان واحد."], ["اختر شكل المصحف", "المدينة بطبعاته، أو التجويد الملوّن، أو الشمرلي، أو القراءات العشرين."], ["اضبط القراءة على راحتك", "لون الورق: نهاري أو كريمي أو عتيق أو ليلي، وملء الشاشة أو صفحة واحدة."]]}, {"img": "tour-2-tasmee.webp", "alt": "صفحة المصحف بالوضع الليلي مع زر «تسميع» في الشريط السفلي", "title": "سمّع حفظك وتابع إتقانك في حسابك الشخصي", "lead": "يتابع تلاوتك كلمةً بكلمة دون إنترنت، ويحفظ سجلّ جلساتك ونسبة إتقانك على جهازك.", "steps": [["اضغط «تسميع»", "من الشريط السفلي في صفحة المصحف وحدّد النطاق أو الاختبار الغيبي."], ["اقرأ من حفظك", "تتوهّج الكلمة التي تنطقها بالذهبي، ويظهر تنبيه الخطأ والتجويد فوراً."], ["راجع حساب التسميع", "سجلّ جلساتك ونقاط قوّتك ومواضع المراجعة محفوظة بخصوصية تامّة على هاتفك."]]}, {"img": "tour-7-shamela.webp", "alt": "خزانة المكتبة الشاملة وكتب التفسير والعلوم الشرعية", "title": "خزانة «المكتبة الشاملة» وبوابة طالب العلم", "lead": "٨٬٥٨٩ كتاباً شرعياً ولغوياً في ٤٠ قسماً، مع ٢١ موسوعة قرآنية وقراءة صوتية طبيعية دون إنترنت.", "steps": [["ابدأ من المسارات الثمانية", "٥٢ كتاباً تأسيسياً مفهرساً للبدء الفوري، أو ابحث في ٨٬٥٨٩ كتاباً بالعنوان والمؤلف."], ["اقرأ بتقليب ورقي وحواشٍ سفلية", "تصفّح بترقيم الجزء والصفحة (ج / ص) وافتح الحواشي بلمسة دون مغادرة موضعك."], ["استمع للقراءة الصوتية الطبيعية", "مُقرئ صوتي عربي يشكّل النص ويظلّل الجملة المقروءة مع تحكم في السرعة ومؤقّت للنوم."]]}, {"img": "tour-3-tadabbur.webp", "alt": "نافذة تدبّر الآية مفتوحة على لوحة المتشابهات", "title": "تدبّر كل آية بأربع لوحات", "lead": "التفسير والقراءات والمتشابهات والمكتبة — كلها حول الآية التي أمامك.", "steps": [["اضغط مطولاً على أي آية", "تنفتح «نافذة تدبّر الآية» أسفل الصفحة."], ["قارن بين ٢١ موسوعة قرآنية", "الطبري، ابن كثير، القرطبي، السعدي، التحرير والتنوير، أضواء البيان، والإعراب."], ["قارن المتشابهات وانتقل إليها", "الفروق ملوّنة مع ضابط للحفظ، واضغط لتنتقل ثم تعود إلى موضعك."]]}, {"img": "tour-5-tools.webp", "alt": "مواقيت الصلاة واستوديو الأذان والمواسم الهجرية والودجات", "title": "استوديو الأذان المخصّص ومواسم العام الهجري", "lead": "أذان بصوتك المفضّل، ونغمة هادئة للفجر والسحور، ومتابعة ١٦ موسماً إيمانياً.", "steps": [["افتح «استوديو الأذان المخصّص»", "اختر أي مقطع صوتي من هاتفك، اضبط بدايته ونهايته وتدرّجه الهادئ، وعيّنه للفجر أو لكل الصلوات."], ["تابع المواسم الهجرية والسحور", "تنبيه ليلة المناسبة عند المغرب لرمضان وعرفة وعاشوراء والأيام البيض، ومنبّه سحور بضغطة واحدة."], ["الشروق والثلث الأخير و٥ ودجات", "عدّ تنازلي للشروق والضحى وحساب للثلث الأخير، مع ودجات أنيقة للمواقيت والورد والمناسبات."]]}];</script>
+
 <script src="config.js?v=1600"></script>
 <script src="assets/app.js?v=1600"></script>
 </body>
