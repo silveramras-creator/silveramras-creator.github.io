@@ -1,4 +1,4 @@
-/* Husn al-Suhba — site engine v3 (1.5.98). Zero-jargon UI; verification stays silent. */
+/* Husn al-Suhba — site engine v4 (1.6.0). Verification never blocks the page. */
 "use strict";
 (function () {
   var CFG = window.WIRD_CONFIG || {};
@@ -98,6 +98,7 @@
   $$("[data-share]").forEach(function (b) { b.addEventListener("click", function () { share(b); }); });
   $$("[data-copy]").forEach(function (b) { b.addEventListener("click", function () { copyText(ROOT + "apk/", b, "تم نسخ الرابط ✓"); }); });
   $$("[data-copy-site]").forEach(function (b) { b.addEventListener("click", function () { copyText(ROOT, b, "تم نسخ الرابط ✓"); }); });
+  $$("[data-copy-sha]").forEach(function (b) { b.addEventListener("click", function () { var c = document.querySelector("[data-sha]"); if (c) copyText(c.textContent.trim(), b, "تم نسخ البصمة ✓"); }); });
   $$("[data-intent]").forEach(function (a) { a.href = INTENT; });
   var tx = $("toastx"); if (tx) tx.addEventListener("click", function () { $("toast").classList.remove("show"); });
 
@@ -155,7 +156,7 @@
       .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.text(); })
       .then(verify)
       .then(function (ch) { hydrate(ch); resolve(true); },
-            function () { window.__wirdVerified = false; resolve(false); });   // silent: the page keeps working
+            function () { window.__wirdVerified = false; $$("#seal").forEach(function (n) { n.classList.add("bad"); }); resolve(false); });   // the page keeps working
   });
   window.__wirdVerifiedP = verified;
 
